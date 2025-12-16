@@ -1,0 +1,2 @@
+# rblx-poisson-disk-sampling
+A package tool that uses [Poisson Disk Sampling algorithm](https://en.wikipedia.org/wiki/Supersampling#Poisson_disk) for creating randomly looking yet evenly spaced point positions in a space.
